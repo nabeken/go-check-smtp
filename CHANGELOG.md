@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.12](https://github.com/nabeken/go-check-smtp/compare/v0.1.11...v0.1.12) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update go to v1.27.5 ([#192](https://github.com/nabeken/go-check-smtp/issues/192)) ([f24152d](https://github.com/nabeken/go-check-smtp/commit/f24152df4a72e9bac6fe17da4015d97e9b1d593d))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([#191](https://github.com/nabeken/go-check-smtp/issues/191)) ([4fb9ff6](https://github.com/nabeken/go-check-smtp/commit/4fb9ff6fd63871d3d6225fcce9a5f7f5eb78f2de))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#193](https://github.com/nabeken/go-check-smtp/issues/193)) ([afce2b6](https://github.com/nabeken/go-check-smtp/commit/afce2b6125cc92a6a1c22ef27f760a206e860f77))
+* **deps:** update module github.com/nabeken/nagiosplugin/v2 to v2.0.3 ([#189](https://github.com/nabeken/go-check-smtp/issues/189)) ([a0deae9](https://github.com/nabeken/go-check-smtp/commit/a0deae9868bc0d44f6d0f995a41779b1c95ec12b))
+
 ## [0.1.11](https://github.com/nabeken/go-check-smtp/compare/v0.1.10...v0.1.11) (2026-11-18)
 
 
